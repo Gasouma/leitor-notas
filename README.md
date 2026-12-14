@@ -2,7 +2,7 @@
 
 Você manda a foto ou o PDF da nota fiscal ou do boleto, e os dados caem numa linha da planilha, já conferidos. Chega de digitar número, CNPJ e vencimento à mão.
 
-![Demonstração](docs/preview.png)
+![Demonstração](docs/demo.gif)
 
 Demonstração com dados 100% fictícios. Para rodar: veja "Rodar localmente".
 
