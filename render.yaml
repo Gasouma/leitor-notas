@@ -1,0 +1,17 @@
+# Deploy gratuito no Render (não publicado; depende de aprovação).
+services:
+  - type: web
+    name: leitor-notas-demo
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "7860"
+      - key: LLM_PROVIDER
+        value: fake          # troque para gemini e defina GEMINI_API_KEY para ativar a leitura de fotos
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LIMITE_IA_DIA
+        value: "18"

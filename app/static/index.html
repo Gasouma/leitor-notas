@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leitor de Notas Fiscais e Boletos - demonstração</title>
+  <meta name="description" content="Envie a foto ou o PDF de uma nota fiscal ou boleto e veja os dados caírem na planilha. Demonstração com dados fictícios.">
+  <link rel="stylesheet" href="/static/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-in">
+      <div class="marca">
+        <span class="selo" aria-hidden="true">R$</span>
+        <div>
+          <h1>Leitor de Notas e Boletos</h1>
+          <p>Do papel para a planilha, com conferência automática</p>
+        </div>
+      </div>
+      <span class="demo-tag">Demonstração &middot; dados fictícios</span>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <aside class="aviso-lgpd" role="note">
+      <strong>Privacidade (LGPD):</strong> não envie documentos reais nesta demonstração. Os arquivos são lidos em memória
+      e descartados logo após a leitura, sem gravação em disco e sem armazenamento. As linhas da planilha ficam só na sua
+      sessão por 1 hora. Aceita PDF, JPG e PNG de até <span id="max-mb">8</span> MB.
+    </aside>
+
+    <div class="grade">
+      <section class="cartao" aria-labelledby="t1">
+        <h2 id="t1"><span class="num">1</span> Documento</h2>
+        <label class="soltar" id="soltar" tabindex="0">
+          <input type="file" id="arquivo" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png" hidden>
+          <span class="soltar-t">Arraste a nota ou o boleto aqui</span>
+          <span class="soltar-s">ou clique para escolher (PDF, JPG, PNG)</span>
+        </label>
+
+        <h3 class="sub">Ou teste com um exemplo pronto</h3>
+        <div class="exemplos" id="exemplos" aria-live="polite"></div>
+        <p class="nota-pe" id="aviso-ia"></p>
+
+        <div class="previa" id="previa" hidden>
+          <div class="previa-t" id="previa-t"></div>
+          <div class="previa-corpo" id="previa-corpo"></div>
+        </div>
+      </section>
+
+      <section class="cartao" aria-labelledby="t2">
+        <h2 id="t2"><span class="num">2</span> Campos extraídos</h2>
+        <div id="vazio" class="vazio">Envie um documento ou clique em um exemplo para ver os campos aqui.</div>
+        <div id="carregando" class="carregando" hidden><span class="giro"></span> Lendo o documento...</div>
+        <div id="erro" class="caixa erro" hidden role="alert"></div>
+
+        <div id="resultado" hidden>
+          <div class="resumo">
+            <div>
+              <span class="rot">Documento</span>
+              <strong id="r-tipo"></strong>
+            </div>
+            <div>
+              <span class="rot">Leitura por</span>
+              <strong id="r-origem"></strong>
+            </div>
+            <div class="conf">
+              <span class="rot">Confiança <b id="r-conf-n"></b></span>
+              <div class="barra"><div id="r-conf-b"></div></div>
+              <span class="conf-n" id="r-conf-nivel"></span>
+            </div>
+          </div>
+          <div id="r-avisos"></div>
+          <form id="form" autocomplete="off"></form>
+          <div class="acoes">
+            <button type="button" class="btn primario" id="btn-add">Adicionar à planilha</button>
+            <button type="button" class="btn" id="btn-descartar">Descartar</button>
+          </div>
+          <p class="nota-pe" id="msg-add" role="status"></p>
+        </div>
+      </section>
+    </div>
+
+    <section class="cartao largo" aria-labelledby="t3">
+      <div class="cab-planilha">
+        <h2 id="t3"><span class="num">3</span> Planilha</h2>
+        <div class="downloads">
+          <a class="btn primario" href="/api/planilha.xlsx" download>Baixar Excel</a>
+          <a class="btn" href="/api/planilha.csv?aba=notas" download>CSV notas</a>
+          <a class="btn" href="/api/planilha.csv?aba=boletos" download>CSV boletos</a>
+          <button type="button" class="btn fantasma" id="btn-limpar">Limpar</button>
+        </div>
+      </div>
+      <div class="abas" role="tablist">
+        <button role="tab" class="aba ativa" data-aba="nota" aria-selected="true">Notas <span id="n-nota">0</span></button>
+        <button role="tab" class="aba" data-aba="boleto" aria-selected="false">Boletos <span id="n-boleto">0</span></button>
+        <span class="total-aba" id="total-aba"></span>
+      </div>
+      <div class="rolagem"><table class="tabela" id="tabela"></table></div>
+      <p class="nota-pe">O Excel completo traz todas as colunas (chave de acesso, linha digitável, observações), totais no topo e linhas a revisar destacadas. Em uso real, a planilha pode ser um arquivo seu ou uma aba do Google Sheets.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div>
+      <strong>Quer isso no seu escritório ou empresa?</strong>
+      Gabriel Martins &middot;
+      <a href="https://wa.me/5527999941688" target="_blank" rel="noopener">WhatsApp (27) 99994-1688</a> &middot;
+      <a href="mailto:sgabrielm2001@hotmail.com">sgabrielm2001@hotmail.com</a>
+    </div>
+    <div class="peq">Todos os documentos de exemplo são fictícios (empresas, CNPJs e banco inventados) e não têm valor fiscal.</div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

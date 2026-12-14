@@ -1,0 +1,184 @@
+[
+ {
+  "id": "nfe-metalurgica",
+  "titulo": "NF-e (DANFE) - Metalúrgica Alfa",
+  "descricao": "DANFE em PDF com texto: lido por regras, sem IA.",
+  "arquivo": "nfe-metalurgica.pdf",
+  "tipo_arquivo": "pdf",
+  "gabarito": {
+   "tipo": "nota",
+   "campos": {
+    "subtipo": "NF-e",
+    "numero": "000.012.345",
+    "serie": "001",
+    "data_emissao": "12/11/2026",
+    "emitente": "Metalúrgica Alfa Exemplo Ltda",
+    "cnpj_emitente": "91.998.500/0001-10",
+    "destinatario": "Oficina Theta Exemplo Ltda",
+    "doc_destinatario": "95.360.060/0001-21",
+    "valor_total": "3.052,00",
+    "chave_acesso": "3526 1191 9985 0000 0110 5500 1000 0123 4519 8051 2838",
+    "descricao": "Parafuso sextavado M8 x 40 aço zincado; Porca sextavada M8 zincada; Arruela lisa M8 inox; Chapa de aço 2 mm 1000x500"
+   }
+  }
+ },
+ {
+  "id": "nfe-distribuidora",
+  "titulo": "NF-e (DANFE) - Distribuidora Beta",
+  "descricao": "Outro DANFE em PDF com texto.",
+  "arquivo": "nfe-distribuidora.pdf",
+  "tipo_arquivo": "pdf",
+  "gabarito": {
+   "tipo": "nota",
+   "campos": {
+    "subtipo": "NF-e",
+    "numero": "000.087.610",
+    "serie": "002",
+    "data_emissao": "03/12/2026",
+    "emitente": "Distribuidora Beta Exemplo S.A.",
+    "cnpj_emitente": "98.430.815/0001-05",
+    "destinatario": "Padaria Iota Exemplo ME",
+    "doc_destinatario": "98.586.960/0001-80",
+    "valor_total": "7.416,20",
+    "chave_acesso": "3526 1298 4308 1500 0105 5500 1000 0876 1016 5888 0732",
+    "descricao": "Farinha de trigo tipo 1 saco 25 kg; Açúcar cristal saco 50 kg; Fermento biológico seco 500 g"
+   }
+  }
+ },
+ {
+  "id": "nfse-consultoria",
+  "titulo": "NFS-e - Consultoria Gama",
+  "descricao": "Nota de serviço em PDF com texto.",
+  "arquivo": "nfse-consultoria.pdf",
+  "tipo_arquivo": "pdf",
+  "gabarito": {
+   "tipo": "nota",
+   "campos": {
+    "subtipo": "NFS-e",
+    "numero": "2026/000321",
+    "serie": "",
+    "data_emissao": "30/11/2026",
+    "emitente": "Consultoria Gama Exemplo ME",
+    "cnpj_emitente": "91.721.960/0001-04",
+    "destinatario": "Comercial Ômega Exemplo Ltda",
+    "doc_destinatario": "93.746.093/0001-89",
+    "valor_total": "4.850,00",
+    "chave_acesso": "",
+    "descricao": "Consultoria em organização financeira e fluxo de caixa, referente ao mês de novembro de 2026 (40 horas)."
+   }
+  }
+ },
+ {
+  "id": "cupom-mercado",
+  "titulo": "Cupom fiscal (foto) - Mercado Bom Preço",
+  "descricao": "Foto de cupom NFC-e: exige IA com visão.",
+  "arquivo": "cupom-mercado.png",
+  "tipo_arquivo": "imagem",
+  "gabarito": {
+   "tipo": "nota",
+   "campos": {
+    "subtipo": "Cupom fiscal",
+    "numero": "004512",
+    "serie": "001",
+    "data_emissao": "12/11/2026",
+    "emitente": "Mercado Bom Preço Exemplo Ltda",
+    "cnpj_emitente": "99.337.510/0001-16",
+    "destinatario": "",
+    "doc_destinatario": "",
+    "valor_total": "110,50",
+    "chave_acesso": "3526 1199 3375 1000 0116 6500 1000 0045 1217 8721 4958",
+    "descricao": "Arroz, feijão, óleo, café e leite"
+   }
+  }
+ },
+ {
+  "id": "nfse-agencia",
+  "titulo": "NFS-e (escaneada) - Agência Delta",
+  "descricao": "Nota de serviço escaneada em PNG: exige IA com visão.",
+  "arquivo": "nfse-agencia.png",
+  "tipo_arquivo": "imagem",
+  "gabarito": {
+   "tipo": "nota",
+   "campos": {
+    "subtipo": "NFS-e",
+    "numero": "2026/001874",
+    "serie": "",
+    "data_emissao": "09/12/2026",
+    "emitente": "Agência Delta Exemplo Ltda",
+    "cnpj_emitente": "97.056.747/0001-01",
+    "destinatario": "Comercial Ômega Exemplo Ltda",
+    "doc_destinatario": "93.746.093/0001-89",
+    "valor_total": "2.380,50",
+    "chave_acesso": "",
+    "descricao": "Criação de peças gráficas e gestão de redes sociais, pacote mensal de dezembro de 2026."
+   }
+  }
+ },
+ {
+  "id": "boleto-aluguel",
+  "titulo": "Boleto - Aluguel (Imobiliária Épsilon)",
+  "descricao": "Boleto em PDF com texto: linha digitável validada pelo algoritmo.",
+  "arquivo": "boleto-aluguel.pdf",
+  "tipo_arquivo": "pdf",
+  "gabarito": {
+   "tipo": "boleto",
+   "campos": {
+    "banco": "999",
+    "beneficiario": "Imobiliária Épsilon Exemplo Ltda",
+    "cnpj_beneficiario": "99.606.110/0001-69",
+    "pagador": "Oficina Theta Exemplo Ltda",
+    "doc_pagador": "95.360.060/0001-21",
+    "numero_documento": "ALG-2027-01",
+    "vencimento": "10/01/2027",
+    "valor": "3.250,00",
+    "linha_digitavel": "99990.04907 17425.006412 73709.132903 4 16870000325000",
+    "codigo_barras": "99994168700003250000049017425006417370913290"
+   }
+  }
+ },
+ {
+  "id": "boleto-energia",
+  "titulo": "Boleto (foto) - Companhia de Energia Zeta",
+  "descricao": "Foto de boleto: exige IA com visão; a linha lida é conferida pelo algoritmo.",
+  "arquivo": "boleto-energia.png",
+  "tipo_arquivo": "imagem",
+  "gabarito": {
+   "tipo": "boleto",
+   "campos": {
+    "banco": "999",
+    "beneficiario": "Companhia de Energia Zeta Exemplo S.A.",
+    "cnpj_beneficiario": "99.190.751/0001-85",
+    "pagador": "Padaria Iota Exemplo ME",
+    "doc_pagador": "98.586.960/0001-80",
+    "numero_documento": "FAT-8841230",
+    "vencimento": "28/12/2026",
+    "valor": "1.187,64",
+    "linha_digitavel": "99992.14191 45177.207664 12615.203648 2 16740000118764",
+    "codigo_barras": "99992167400001187642141945177207661261520364"
+   }
+  }
+ },
+ {
+  "id": "nfe-chave-invalida",
+  "titulo": "NF-e com erro - chave de acesso inconsistente",
+  "descricao": "DANFE com dígito verificador da chave errado: o sistema marca para revisão.",
+  "arquivo": "nfe-chave-invalida.pdf",
+  "tipo_arquivo": "pdf",
+  "gabarito": {
+   "tipo": "nota",
+   "campos": {
+    "subtipo": "NF-e",
+    "numero": "000.001.208",
+    "serie": "001",
+    "data_emissao": "20/11/2026",
+    "emitente": "Distribuidora Beta Exemplo S.A.",
+    "cnpj_emitente": "98.430.815/0001-05",
+    "destinatario": "Comercial Ômega Exemplo Ltda",
+    "doc_destinatario": "93.746.093/0001-89",
+    "valor_total": "1.432,80",
+    "chave_acesso": "3526 1198 4308 1500 0105 5500 1000 0012 0813 8552 7280",
+    "descricao": "Caixa de papelão 40x30x30 (pct 25); Fita adesiva 48 mm x 100 m"
+   }
+  }
+ }
+]
