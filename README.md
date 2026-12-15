@@ -4,7 +4,7 @@ Você manda a foto ou o PDF da nota fiscal ou do boleto, e os dados caem numa li
 
 ![Demonstração](docs/demo.gif)
 
-Demonstração com dados 100% fictícios. Para rodar: veja "Rodar localmente".
+**Demo ao vivo:** https://leitor-notas-demo.onrender.com (dados 100% fictícios; no plano gratuito o primeiro acesso pode levar até 1 minuto). Para rodar no seu PC: veja "Rodar localmente".
 
 ## O problema
 
