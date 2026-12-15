@@ -1,4 +1,4 @@
-# Deploy gratuito no Render (não publicado; depende de aprovação).
+# Deploy gratuito no Render: New > Blueprint > este repositório; cole só a GEMINI_API_KEY.
 services:
   - type: web
     name: leitor-notas-demo
@@ -10,7 +10,9 @@ services:
       - key: PORT
         value: "7860"
       - key: LLM_PROVIDER
-        value: fake          # troque para gemini e defina GEMINI_API_KEY para ativar a leitura de fotos
+        value: gemini        # sem chave, os exemplos usam resultado pré-calculado
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
       - key: GEMINI_API_KEY
         sync: false
       - key: LIMITE_IA_DIA
